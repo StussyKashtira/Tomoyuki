@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>白井智之 · 全作品</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container">
+      <div class="nav-content">
+        <a href="index.html" class="nav-title">
+          白井智之 <span>·</span> 全作品
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1 class="hero-title">
+        白井智之
+        <span class="jp">Tomoyuki Shirai · 全作品一览</span>
+      </h1>
+      <p class="hero-desc">
+        日本著名推理小说家，以极其硬核的「特殊设定推理」和尺度极大的猎奇世界观而闻名。
+        被称为「鬼畜系特殊设定能手」，其核心特点是在极其怪诞、甚至重口味的背景下，
+        展开严丝合缝、逻辑多重反转的本格推理。
+      </p>
+
+      <div class="stats">
+        <div class="stat-item">
+          <span class="stat-number">12</span>
+          <span class="stat-label">长篇/短篇集</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">6</span>
+          <span class="stat-label">代表作短篇</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2014</span>
+          <span class="stat-label">出道年份</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">9.5</span>
+          <span class="stat-label">最高评分</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="filter-bar">
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">全部作品</button>
+        <button class="filter-btn" data-filter="novel">长篇</button>
+        <button class="filter-btn" data-filter="collection">短篇集</button>
+        <button class="filter-btn" data-filter="short">代表作短篇</button>
+      </div>
+      <div class="sort-group">
+        <span class="sort-label">排序：</span>
+        <select id="sort-select" class="sort-select">
+          <option value="year-desc">出版年份 ↓</option>
+          <option value="year-asc">出版年份 ↑</option>
+          <option value="rating-desc">评分 高 → 低</option>
+          <option value="rating-asc">评分 低 → 高</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="works-grid" class="works-grid">
+    </div>
+
+    <div id="empty-state" style="display: none; text-align: center; padding: 60px 0; color: var(--text-muted);">
+      <p>暂无符合条件的作品</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-rating-note">
+        评分说明：评分基于作品完成度、诡计创新性、阅读体验等综合评定，
+        满分 <strong>10</strong> 分，仅代表个人观点
+      </p>
+      <p>数据来源：白井智之全作品.md · 由 Cursor AI 辅助整理</p>
+    </div>
+  </footer>
+
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
